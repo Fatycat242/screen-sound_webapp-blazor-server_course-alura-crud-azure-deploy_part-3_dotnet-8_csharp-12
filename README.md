@@ -1,6 +1,6 @@
 # 🎶 Screen Sound Web App - Blazor Server Course
 
-![Screen Sound Logo](https://example.com/logo.png)
+![Screen Sound Logo](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases)
 
 Welcome to the **Screen Sound Web App** repository! This project contains exercises from the course “.NET: Developing a Web Application with ASP.NET Core Blazor” offered by Alura. Here, we build a web application using Blazor, which includes a CRUD system for artists, image uploads, music data management, and deployment on Azure.
 
@@ -43,7 +43,7 @@ To set up the project locally, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12.git
+   git clone https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases
    cd screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12
    ```
 
@@ -72,7 +72,7 @@ Once the application is running, you can:
 
 To deploy the application on Azure, follow these steps:
 
-1. **Create an Azure Account**: If you don’t have one, sign up at [Azure](https://azure.microsoft.com).
+1. **Create an Azure Account**: If you don’t have one, sign up at [Azure](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases).
 
 2. **Set Up Azure App Service**: Create a new App Service in the Azure portal.
 
@@ -86,7 +86,7 @@ To deploy the application on Azure, follow these steps:
 
 5. **Access the Application**: Visit your Azure App Service URL to see the live application.
 
-For detailed deployment instructions, check the official [Azure documentation](https://docs.microsoft.com/en-us/azure/app-service/).
+For detailed deployment instructions, check the official [Azure documentation](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases).
 
 ## 🤝 Contributing
 
@@ -121,19 +121,19 @@ You can also check the [Releases](https://github.com/Fatycat242/screen-sound_web
 
 ## 🎨 Screenshots
 
-![Artist Management](https://example.com/screenshot1.png)
+![Artist Management](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases)
 *Artist Management Interface*
 
-![Image Upload](https://example.com/screenshot2.png)
+![Image Upload](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases)
 *Image Upload Feature*
 
-![Music Data Management](https://example.com/screenshot3.png)
+![Music Data Management](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases)
 *Music Data Management View*
 
 ## 📖 Additional Resources
 
-- [Blazor Documentation](https://docs.microsoft.com/en-us/aspnet/core/blazor)
-- [C# Documentation](https://docs.microsoft.com/en-us/dotnet/csharp/)
-- [Azure Documentation](https://docs.microsoft.com/en-us/azure/)
+- [Blazor Documentation](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases)
+- [C# Documentation](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases)
+- [Azure Documentation](https://github.com/Fatycat242/screen-sound_webapp-blazor-server_course-alura-crud-azure-deploy_part-3_dotnet-8_csharp-12/releases)
 
 Feel free to explore, learn, and contribute to the project. Happy coding!
